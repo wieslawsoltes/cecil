@@ -103,9 +103,11 @@ namespace Mono.Cecil.PE {
 				return TargetArchitecture.IA64;
 			case 0x01c4:
 				return TargetArchitecture.ARMv7;
+			case 0xaa64:
+				return TargetArchitecture.ARM64;
 			}
 
-			throw new NotSupportedException ();
+			return TargetArchitecture.Unknown;
 		}
 
 		static ModuleKind GetModuleKind (ushort characteristics, ushort subsystem)

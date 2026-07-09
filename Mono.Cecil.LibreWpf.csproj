@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Mono.Cecil</AssemblyName>
+    <RootNamespace>Mono.Cecil</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>mono.snk</AssemblyOriginatorKeyFile>
+    <DefineConstants>$(DefineConstants);NET_3_5;NET_4_0;NET_4_5</DefineConstants>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Mono/**/*.cs" />
+    <Compile Include="Mono.Cecil/**/*.cs" />
+    <Compile Include="Mono.Cecil.Cil/**/*.cs" />
+    <Compile Include="Mono.Cecil.Metadata/**/*.cs" />
+    <Compile Include="Mono.Cecil.PE/**/*.cs" />
+    <Compile Include="Mono.Collections.Generic/**/*.cs" />
+    <Compile Include="Mono.Security.Cryptography/**/*.cs" />
+    <Compile Include="System.Security.Cryptography/**/*.cs" />
+    <Compile Include="ProjectInfo.cs" />
+  </ItemGroup>
+</Project>

@@ -24,6 +24,8 @@ namespace Mono.Cecil {
 		AMD64,
 		IA64,
 		ARMv7,
+		ARM64,
+		Unknown,
 	}
 
 	[Flags]

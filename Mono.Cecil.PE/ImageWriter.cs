@@ -54,7 +54,9 @@ namespace Mono.Cecil.PE {
 		{
 			this.module = module;
 			this.metadata = metadata;
-			this.pe64 = module.Architecture == TargetArchitecture.AMD64 || module.Architecture == TargetArchitecture.IA64;
+			this.pe64 = module.Architecture == TargetArchitecture.AMD64
+				|| module.Architecture == TargetArchitecture.IA64
+				|| module.Architecture == TargetArchitecture.ARM64;
 			this.has_reloc = module.Architecture == TargetArchitecture.I386;
 			this.GetDebugHeader ();
 			this.GetWin32Resources ();
@@ -204,6 +206,8 @@ namespace Mono.Cecil.PE {
 				return 0x0200;
 			case TargetArchitecture.ARMv7:
 				return 0x01c4;
+			case TargetArchitecture.ARM64:
+				return 0xaa64;
 			}
 
 			throw new NotSupportedException ();
